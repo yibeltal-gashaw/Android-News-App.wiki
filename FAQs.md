@@ -20,12 +20,10 @@ This section covers common questions and troubleshooting tips for the Android-Ne
 **A:**  
 - These warnings indicate some build scripts or plugins use outdated features that will be removed in future Gradle versions.  
 - Run the build with detailed warnings using:  
-  ```bash
-  ./gradlew build --warning-mode all
- ```
+ `` ./gradlew build --warning-mode all``
 Review and update deprecated usages in your build.gradle files or plugin versions.
 
-### 3. Application Crashes or UI Issues
+## 3. Application Crashes or UI Issues
 
 **Q:** The app crashes or UI doesn’t load as expected. What should I check?
 
