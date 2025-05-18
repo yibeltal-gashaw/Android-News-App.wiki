@@ -29,4 +29,20 @@ This section explains the overall architecture and key components used in the An
 ---
 
 ## Package Structure (example)
+com.yourname.androidnewsapp
+├── data # Data layer (API services, models)
+├── ui # UI components (Activities, Fragments, Composables)
+├── viewmodel # ViewModel classes
+├── utils # Utility classes/helpers
+└── di # Dependency Injection setup (if used)
+
+---
+
+## Flow Summary
+
+1. The **View** subscribes to **ViewModel** LiveData.
+2. The **ViewModel** requests data from **Model** (Repository).
+3. The **Repository** fetches news from API (via Retrofit).
+4. The **ViewModel** exposes data back to the **View**.
+5. The **View** updates UI accordingly.
 
