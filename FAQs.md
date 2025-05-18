@@ -1,5 +1,3 @@
-# FAQs
-
 This section covers common questions and troubleshooting tips for the Android-News-App.
 
 ---
